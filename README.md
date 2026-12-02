@@ -15,8 +15,8 @@ Basic cormfortable music player with AI parser for any device
  - Четыре базовые темы (Тёмная, OLED, Светлая, Мятная) с возможностью полной кастомизации цветов и элементов.
  
  - Open Source: Полностью открытый исходный код, созданный сообществом для общества. Никакой рекламы, никаких скрытых платежей — только музыка.
-**
-Скачать здесь: https://github.com/anatonw/OverPlayer/releases/new**
+
+**Скачать здесь:** https://github.com/anatonw/OverPlayer/releases/new
 
 **ENG**
 
@@ -34,4 +34,4 @@ Anyway, I’m tired of paying for everything, so I bought myself a player and se
  
  - Open Source: fully open‑source code created by the community for the community. No ads, no hidden fees — just music.
 
-**Download here: https://github.com/anatonw/OverPlayer/releases/new**
+**Download here:** https://github.com/anatonw/OverPlayer/releases/new
